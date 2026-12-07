@@ -3,64 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>You're Here Again | Devious Devs</title>
-  <meta name="description" content="You're Here Again is a fast, chaotic first-person boomer shooter built for speedrunning, by Devious Devs.">
-  <link rel="icon" href="assets/icon.png">
+  <title>Devious Devs</title>
+  <meta name="description" content="Devious Devs is a small independent game studio from New Zealand, makers of You're Here Again.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=IBM+Plex+Sans:wght@400;600&family=Merriweather:wght@900&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site">
+  <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./"><img src="assets/icon.png" alt="">You're Here Again</a>
+      <a class="home" href="./"><img src="assets/wordmark.png" alt="Devious Devs" width="700" height="100"></a>
       <nav>
-        <a href="./" aria-current="page">Game</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <h1><img class="title" src="assets/title.png" alt="You're Here Again"></h1>
-      <p class="tagline">A fast, chaotic first-person boomer shooter built for speedrunning. Blast, slam and dash through surreal levels, then chase a better time on the leaderboards.</p>
-      <nav class="stores" aria-label="Get the game">
-        <a class="store" href="https://store.steampowered.com/app/3386150/" rel="noopener">Steam</a>
-        <a class="store" href="https://store.epicgames.com/p/youre-here-again" rel="noopener">Epic Games Store</a>
-        <a class="store soon" href="https://play.google.com/store/apps/details?id=com.deviousdevs.yourehereagain" rel="noopener">Google Play <span>Coming soon</span></a>
-      </nav>
+  <main>
+    <section class="feature" aria-label="Featured game" style="padding:0">
+      <a href="games/youre-here-again/"><img class="art" src="assets/yha-hero.jpg" alt="The world of You're Here Again: floating eyeballs, smiley faces and red mushrooms around a lone door" width="2400" height="775"></a>
+      <div class="wrap band">
+        <div>
+          <span class="label">Out now in Early Access</span>
+          <h1>You're Here Again</h1>
+          <p>A weirdcore, fast-paced movement shooter set in the space between the end of life and whatever comes after.</p>
+        </div>
+        <div class="buttons">
+          <a class="btn" href="https://store.steampowered.com/app/3386150/" rel="noopener">Steam</a>
+          <a class="btn" href="https://store.epicgames.com/p/youre-here-again" rel="noopener">Epic Games Store</a>
+          <a class="btn ghost" href="games/youre-here-again/">More info</a>
+        </div>
+      </div>
     </section>
 
-    <h2>About the game</h2>
-    <p>You're Here Again is a first-person shooter by Devious Devs, a small independent studio. Every level is a race: clear it as fast as you can, grab the collectables, earn your rank and compare your time with other players.</p>
-    <ul class="features">
-      <li>Devastating weapons, from a revolver to a rocket launcher, a chainsaw and a dash sword</li>
-      <li>Unique enemies and three boss fights</li>
-      <li>Online leaderboards and competitive timing for every level</li>
-      <li>Achievements and ranks to master</li>
-      <li>A built-in level creator, with community levels to play</li>
-      <li>Available for Windows and Android</li>
-    </ul>
+    <section id="games">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section">Games</h2>
+          <span class="label">01 released / more brewing</span>
+        </div>
+        <div class="games">
+          <a class="card" href="games/youre-here-again/">
+            <div class="thumb"><img src="assets/yha-card.jpg" alt="You're Here Again key art" width="1232" height="706" loading="lazy"></div>
+            <h3>You're Here Again</h3>
+            <p>Weirdcore movement shooter. Race the clock, beat the bosses, build your own levels.</p>
+            <ul class="tags">
+              <li class="hot">Early Access</li>
+              <li>Steam</li>
+              <li>Epic</li>
+              <li>Android soon</li>
+            </ul>
+          </a>
+          <div class="card secret">
+            <div class="thumb"><img src="assets/mascot.png" alt="" width="600" height="600" loading="lazy"></div>
+            <h3>Something devious</h3>
+            <p>Our next game is in the works. We're not allowed to say more yet.</p>
+            <ul class="tags"><li>In development</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <h2>Screenshots</h2>
-    <div class="shots">
-      <img src="assets/shot-004012.jpg" alt="Flying eyeballs over a grassy floating island" loading="lazy" width="1280" height="720">
-      <img src="assets/shot-003114.jpg" alt="Gameplay screenshot of You're Here Again" loading="lazy" width="1280" height="720">
-      <img src="assets/shot-003709.jpg" alt="Gameplay screenshot of You're Here Again" loading="lazy" width="1280" height="720">
-      <img src="assets/shot-004220.jpg" alt="Gameplay screenshot of You're Here Again" loading="lazy" width="1280" height="720">
-    </div>
+    <section id="about" class="paper">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section">About</h2>
+          <span class="label">Aotearoa New Zealand</span>
+        </div>
+        <div class="about">
+          <div>
+            <p>Devious Devs is a small independent game studio from New Zealand. We like games that move fast, look a bit wrong and reward you for getting good.</p>
+            <p>Our first game, <a href="games/youre-here-again/">You're Here Again</a>, launched in Early Access on Steam in December 2025, and we build our own engine to make it.</p>
+            <ul class="team" aria-label="The team">
+              <li>Theo Morris</li>
+              <li>k4x1</li>
+              <li>GreenLight</li>
+              <li>yodapowers_</li>
+              <li>Sharkman202</li>
+            </ul>
+          </div>
+          <img src="assets/mascot.png" alt="The Devious Devs mascot, a grinning character in thick glasses, scheming" width="600" height="600" loading="lazy">
+        </div>
+      </div>
+    </section>
 
-    <h2>Contact</h2>
-    <p>Questions, bug reports or privacy requests: <a href="mailto:deviousdevsstudio@gmail.com">deviousdevsstudio@gmail.com</a>.<br>
-    Community: <a href="https://discord.gg/cXxTyRvx8X" rel="noopener">Devious Devs Discord</a>.</p>
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section">Contact</h2>
+        </div>
+        <div class="contact">
+          <div>
+            <span class="label">Email</span><br>
+            <a href="mailto:deviousdevsstudio@gmail.com">deviousdevsstudio@gmail.com</a>
+            <p>Business, press, bugs and privacy requests.</p>
+          </div>
+          <div>
+            <span class="label">Community</span><br>
+            <a href="https://discord.gg/cXxTyRvx8X" rel="noopener">Discord</a>
+            <p>Hang out, share times and report bugs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site">
+  <footer class="site-footer">
     <div class="wrap">
-      <img src="assets/studio.png" alt="Devious Devs">
-      <span>&copy; 2026 Devious Devs. All rights reserved.</span>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms and Conditions</a>
+      <img src="assets/wordmark.png" alt="Devious Devs" width="700" height="100">
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms and Conditions</a>
+      </nav>
+      <span class="copy">&copy; 2026 Devious Devs</span>
     </div>
   </footer>
 </body>
