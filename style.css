@@ -186,8 +186,6 @@ main section { padding: 64px 0; }
 }
 .about p { font-size: 1.1rem; max-width: 600px; }
 .about > img { max-width: 360px; justify-self: center; }
-.about .team { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.about .team li { font: 600 0.85rem/1 var(--mono); border: 2px solid var(--ink); padding: 7px 10px; }
 @media (max-width: 760px) {
   .about { grid-template-columns: 1fr; }
   .about img { max-width: 260px; }
