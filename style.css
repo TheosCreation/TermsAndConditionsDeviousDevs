@@ -7,6 +7,7 @@
   --red: #c8202b;
   --yellow: #f2c230;
   --line: #2e2a26;
+  --discord: #5865f2;
   --display: "Merriweather", Georgia, serif;
   --body: "IBM Plex Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -86,6 +87,18 @@ h2.section {
   border-bottom: 2px solid transparent;
 }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { border-bottom-color: var(--red); color: var(--paper); }
+.site-header nav { align-items: center; }
+.site-header nav a.nav-discord {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  background: var(--discord);
+  border: 0;
+  color: #fff;
+}
+.site-header nav a.nav-discord:hover { background: var(--paper); color: var(--ink); }
+.site-header nav a.nav-discord svg { width: 16px; height: 16px; fill: currentColor; }
 
 /* Featured game */
 .feature { border-bottom: 1px solid var(--line); }
@@ -119,6 +132,7 @@ h2.section {
   box-shadow: 4px 4px 0 var(--red);
   transition: transform 0.08s, box-shadow 0.08s;
 }
+.btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .btn:hover { color: var(--ink); transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--red); }
 .btn.ghost { background: transparent; color: var(--paper); }
 .btn.soon { background: transparent; color: var(--paper-dim); border-color: var(--line); box-shadow: none; }
@@ -182,7 +196,66 @@ main section { padding: 64px 0; }
 /* Contact */
 .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 28px; }
 .contact div { border-top: 2px solid var(--line); padding-top: 14px; }
-.contact a { font-family: var(--display); font-weight: 900; font-size: 1.3rem; word-break: break-word; }
+.contact a.email { font-family: var(--display); font-weight: 900; font-size: 1.3rem; word-break: break-word; }
+
+/* Discord, the main community link */
+.discord-cta {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  background: var(--discord);
+  color: #fff;
+  padding: 28px;
+  margin-bottom: 36px;
+  border: 2px solid var(--paper);
+  box-shadow: 8px 8px 0 var(--red);
+}
+.discord-cta .mark { width: 72px; height: 72px; fill: #fff; }
+.discord-cta .label { color: #dfe2ff; }
+.discord-cta h3 { font-size: clamp(1.6rem, 4vw, 2.3rem); margin: 6px 0 8px; }
+.discord-cta p { margin: 0; max-width: 560px; }
+.discord-cta .btn { padding: 15px 22px; font-size: 1rem; }
+@media (max-width: 760px) {
+  .discord-cta { grid-template-columns: 1fr; padding: 22px; }
+  .discord-cta .mark { width: 52px; height: 52px; }
+}
+
+/* Social links */
+.follow { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.follow a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 2px solid var(--line);
+  color: var(--paper);
+  text-decoration: none;
+  font: 600 0.85rem/1 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.follow a:hover { border-color: var(--paper); color: var(--yellow); }
+.follow svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+
+.socials { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.site-footer .socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 9px;
+  color: var(--paper-dim);
+  border: 1px solid var(--line);
+  text-decoration: none;
+}
+.site-footer .socials a:hover { color: var(--paper); border-color: var(--paper); }
+.site-footer .socials a.discord { background: var(--discord); border-color: var(--discord); color: #fff; font: 600 0.8rem/1 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; padding: 0 12px; }
+.site-footer .socials a.discord:hover { background: var(--paper); border-color: var(--paper); color: var(--ink); }
+.site-footer .socials svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Game page */
 .game-top { padding: 32px 0 0; }
