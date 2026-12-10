@@ -59,6 +59,16 @@
         "publisher": {
           "@id": "https://deviousdevs.co.nz/#org"
         },
+        "trailer": {
+          "@type": "VideoObject",
+          "name": "You're Here Again Trailer",
+          "description": "Trailer for You're Here Again: 33 levels, Steam leaderboards, Steam Workshop custom levels and three bosses.",
+          "thumbnailUrl": "https://deviousdevs.co.nz/assets/yha-trailer.jpg",
+          "uploadDate": "2026-12-10T23:03:55Z",
+          "duration": "PT1M10S",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/tnB2iSnFNPE",
+          "url": "https://www.youtube.com/watch?v=tnB2iSnFNPE"
+        },
         "sameAs": [
           "https://store.steampowered.com/app/3386150/",
           "https://store.epicgames.com/p/youre-here-again"
@@ -135,6 +145,29 @@
     </div>
 
     <section>
+      <div class="section-head"><h2 class="section">Trailer</h2></div>
+      <div class="trailer" data-youtube="tnB2iSnFNPE">
+        <button type="button" aria-label="Play the You're Here Again trailer">
+          <img src="../../assets/yha-trailer.jpg" alt="" width="1280" height="720" loading="lazy">
+          <span class="play" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="trailer-note">The video loads from YouTube when you press play. <a href="https://www.youtube.com/watch?v=tnB2iSnFNPE" rel="noopener">Watch on YouTube</a></p>
+      <script>
+        document.querySelectorAll(".trailer").forEach(function (box) {
+          box.querySelector("button").addEventListener("click", function () {
+            var frame = document.createElement("iframe");
+            frame.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.youtube + "?autoplay=1&rel=0";
+            frame.title = "You're Here Again trailer";
+            frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+            frame.allowFullscreen = true;
+            box.replaceChildren(frame);
+          });
+        });
+      </script>
+    </section>
+
+    <section style="padding-top:0">
       <div class="section-head"><h2 class="section">About this game</h2></div>
       <div class="prose">
         <p>You're Here Again is a weirdcore, fast-paced movement shooter exploring the liminal space between the end of life and whatever comes after. Experience the slow deconstruction of your existence as you use a wide range of weapons to kill the strange creatures inhabiting this strange new realm.</p>
