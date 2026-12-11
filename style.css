@@ -279,7 +279,8 @@ main section { padding: 64px 0; }
 .doc li ul { margin-top: 6px; }
 
 .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
-.shots img { border: 2px solid var(--line); width: 100%; }
+.shots a { display: block; }
+.shots img { border: 2px solid var(--line); width: 100%; height: auto; }
 
 /* Trailer: a local thumbnail until the visitor presses play, then the YouTube player */
 .trailer { position: relative; aspect-ratio: 16 / 9; max-width: 960px; border: 2px solid var(--line); background: #000; }
