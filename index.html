@@ -93,6 +93,7 @@
         "operatingSystem": "Windows, Linux",
         "applicationCategory": "Game",
         "datePublished": "2025-12-13",
+        "dateModified": "2026-12-13",
         "author": {
           "@id": "https://deviousdevs.co.nz/#org"
         },
@@ -135,9 +136,19 @@
       <a href="games/youre-here-again/"><img class="art" src="assets/yha-hero.jpg" alt="The world of You're Here Again: floating eyeballs, smiley faces and red mushrooms around a lone door" width="2400" height="775"></a>
       <div class="wrap band">
         <div>
-          <span class="label">Out now in Early Access</span>
+          <span class="label" data-until="2026-12-12T11:00:00Z">Out now in Early Access</span>
+          <span class="label" data-from="2026-12-12T11:00:00Z" hidden>One year in Early Access</span>
           <h1>You're Here Again</h1>
           <p>A weirdcore, fast-paced movement shooter set in the space between the end of life and whatever comes after. Also searched as Youre Here Again.</p>
+          <p class="news" data-from="2026-12-12T11:00:00Z" hidden><a href="games/youre-here-again/#one-year">One year in: what changed and what's next</a></p>
+          <script>
+            // Anniversary content switches on at midnight 13 December 2026, New Zealand time.
+            document.querySelectorAll("[data-from],[data-until]").forEach(function (el) {
+              var now = Date.now();
+              if (el.dataset.from) el.hidden = now < Date.parse(el.dataset.from);
+              if (el.dataset.until) el.hidden = now >= Date.parse(el.dataset.until);
+            });
+          </script>
         </div>
         <div class="buttons">
           <a class="btn" href="https://store.steampowered.com/app/3386150/" rel="noopener">Steam</a>

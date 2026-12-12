@@ -255,6 +255,27 @@ main section { padding: 64px 0; }
 .site-footer .socials svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
+/* Home page news line under the featured game */
+.feature p.news { margin-top: 12px; font: 600 0.85rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.feature p.news a::after { content: " \2192"; }
+
+/* Anniversary: year one and what's next */
+.year { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 28px; margin-top: 24px; }
+.year > div { border-top: 3px solid var(--red); padding-top: 14px; }
+.year ul { padding-left: 1.2em; margin: 10px 0 0; }
+.year li { margin: 8px 0; }
+.year strong { color: var(--yellow); }
+.year p { color: var(--paper-dim); }
+#one-year:not([hidden]) + section { padding-top: 0; }
+
+/* 404 */
+.lost { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px; align-items: center; padding: 64px 16px; }
+.lost h1 { font-size: clamp(2.2rem, 7vw, 4rem); text-transform: uppercase; }
+.lost p { color: var(--paper-dim); max-width: 520px; }
+.lost .buttons { margin-top: 24px; }
+.lost img { max-width: 320px; justify-self: center; transform: rotate(-6deg); }
+@media (max-width: 760px) { .lost { grid-template-columns: 1fr; } .lost img { max-width: 220px; } }
+
 /* Game page */
 .game-top { padding: 32px 0 0; }
 .back { font: 600 0.85rem/1 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; }

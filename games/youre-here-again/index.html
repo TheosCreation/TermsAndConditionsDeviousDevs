@@ -60,6 +60,7 @@
         "operatingSystem": "Windows, Linux",
         "applicationCategory": "Game",
         "datePublished": "2025-12-13",
+        "dateModified": "2026-12-13",
         "author": {
           "@id": "https://deviousdevs.co.nz/#org"
         },
@@ -154,6 +155,39 @@
       </div>
     </div>
 
+    <section id="one-year" data-from="2026-12-12T11:00:00Z" hidden>
+      <script>
+        // Anniversary section switches on at midnight 13 December 2026, New Zealand time.
+        (function (el) { el.hidden = Date.now() < Date.parse(el.dataset.from); })(document.currentScript.parentElement);
+      </script>
+      <div class="section-head">
+        <h2 class="section">One year in</h2>
+        <span class="label">13 Dec 2025 &ndash; 13 Dec 2026</span>
+      </div>
+      <div class="prose">
+        <p>You're Here Again launched in Early Access on Steam on 13 December 2025. A year later, thank you to everyone who has played, raced the leaderboards, built levels and reported bugs. Here is what changed in year one and what we are working on next.</p>
+      </div>
+      <div class="year">
+        <div>
+          <span class="label">Year one</span>
+          <ul>
+            <li><strong>Rebuilt on our own engine.</strong> The whole game now runs on BrutalForge, the engine we build ourselves.</li>
+            <li><strong>Epic Games Store.</strong> You're Here Again is out on Epic as well as Steam.</li>
+            <li><strong>Level creator and Steam Workshop.</strong> Build your own levels in the game, share them on the Workshop and play what others make.</li>
+            <li><strong>C# code mods.</strong> Mods can add new components, react to combat events and run their own services in the campaign.</li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">What's next</span>
+          <ul>
+            <li><strong>Google Play.</strong> The Android version is in testing and getting close to release.</li>
+            <li><strong>A better mod SDK.</strong> We want modding to be properly supported: more documentation, better tools and a public SDK release, shaped with the community.</li>
+          </ul>
+          <p>Want to help? <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Join the Discord</a> to test builds, share mods and tell us what the SDK needs.</p>
+        </div>
+      </div>
+    </section>
+
     <section>
       <div class="section-head"><h2 class="section">Trailer</h2></div>
       <div class="trailer" data-youtube="tnB2iSnFNPE">
@@ -186,7 +220,8 @@
           <li>Strange enemies and three boss fights</li>
           <li>A timer on every level, with ranks and online leaderboards</li>
           <li>Achievements and collectables to hunt down</li>
-          <li>A built-in level creator, with community levels to play</li>
+          <li>A built-in level creator, with community levels to play from Steam Workshop</li>
+          <li>C# code mods</li>
         </ul>
       </div>
     </section>

@@ -8,6 +8,7 @@ Source of https://deviousdevs.co.nz, served by GitHub Pages from `main` (root). 
 | Game pages | `games/<game>/index.html` |
 | Privacy Policy | `privacy.html` |
 | Terms and Conditions | `terms.html` |
+| Not found (GitHub Pages serves it for any missing URL, so it uses root-relative `/` links) | `404.html` |
 
 All pages share `style.css`; images live in `assets/`.
 
